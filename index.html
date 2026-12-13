@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radar Camera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">RADAR<span>CAMERA</span></div>
+            <div class="system">● SYSTEM ONLINE</div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-text">
+                <p class="small-title">SMART TRAFFIC CONTROL</p>
+                <h1>RADAR CAMERA<br><span>CONTROL SYSTEM</span></h1>
+                <p>Система проверки скорости автомобилей и автоматического расчёта штрафов.</p>
+                <button onclick="checkCars()">ПРОВЕРИТЬ МАШИНЫ</button>
+            </div>
+            <div class="radar-icon">◉</div>
+        </section>
+
+        <section class="statistics">
+            <div class="stat-card">
+                <p>Проверено машин</p>
+                <h2 id="checkedCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Нарушителей</p>
+                <h2 id="violatorCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Общая сумма штрафов</p>
+                <h2 id="totalFine">0</h2>
+                <small>СОМОНИ</small>
+            </div>
+        </section>
+
+        <section class="table-section">
+            <div class="section-title">
+                <div>
+                    <p class="small-title">TRAFFIC REPORT</p>
+                    <h2>Результаты проверки</h2>
+                </div>
+                <span class="badge">LIVE REPORT</span>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Номер</th>
+                            <th>Марка</th>
+                            <th>Владелец</th>
+                            <th>Скорость</th>
+                            <th>Штраф</th>
+                            <th>Статус</th>
+                        </tr>
+                    </thead>
+                    <tbody id="results">
+                        <tr>
+                            <td colspan="6">Нажмите кнопку проверки</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="bottom">
+            <div class="info-card">
+                <p class="small-title">FASTEST VEHICLE</p>
+                <h3>Самая быстрая машина</h3>
+                <p id="fastestCar">Ожидание проверки...</p>
+            </div>
+
+            <div class="info-card">
+                <p class="small-title">VIOLATORS</p>
+                <h3>Список нарушителей</h3>
+                <p id="violatorsList">Пока нет данных</p>
+            </div>
+        </section>
+
+        <footer>
+            RADAR CAMERA SYSTEM © 2026
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
